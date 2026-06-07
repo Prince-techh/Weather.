@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="style.css">
+<body>
+    <div class="navbar">
+        <h1>
+            Weather App
+        </h1>
+        <i class="fa-solid fa-cloud"></i>
+    </div>
+
+    <div class="container">
+        <h1>
+            Enter the city name
+        </h1>
+        <input type="text" id="cityInput" placeholder="City Name">
+        <button id="fetchWeather">Get Weather</button>
+    </div>
+            <div id="weatherResult">
+            <h1>Weather Information</h1>
+            <p id="cityName"></p>
+            <p id="temperature"></p>
+            <p id="Humidity"></p>
+            <p id="condition"></p>
+
+        </div>
+        <script src="app.js"></script>
+</body>
+</html>
